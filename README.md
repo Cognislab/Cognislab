@@ -87,5 +87,5 @@ If you reference these working papers or technical notes in your research, pleas
   title        = {Cognis Lab Research Archive and Specification Index},
   year         = {2026},
   publisher    = {Cognis Lab},
-  howpublished = {\url{[https://cognis-lab.net/](https://cognis-lab.net/)}}
+  howpublished = {\url{https://cognis-lab.net/}}
 }
