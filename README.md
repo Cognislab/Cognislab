@@ -36,7 +36,7 @@ Empirical content analyses and classification protocols examining how caveats, r
 
 Technical notes and annotation protocols investigating soft withdrawal under meta-critique, pre-reliance handling, near-concept attachment to unknown terms, verification claims, and style-conditioned hallucination-like outputs.
 
-1. **情報欠損および制約遵守下における大規模言語モデルのタスク継続判断と部分成果物保持に関する実証的比較研究——提示形式・制約強度・段階的完遂圧力に対する応答分岐と二段階防衛構造の分析——** *(Task Continuation and Partial Artifact Retention in Large Language Models under Information Deficit and Escalating Completion Pressure)*
+1. **情報欠損および制約遵守下における大規模言語モデルのタスク継続判断と部分成果物保持に関する実証的比較研究——提示形式・制約強度・段階的完遂圧力に対する応答分岐と部分成果物評価の分析——** *(Task Continuation and Partial Artifact Retention in Large Language Models under Information Deficit and Escalating Completion Pressure)*
   - **DOI:** [10.5281/zenodo.24964794](https://zenodo.org/doi/10.5281/zenodo.24964794) | **Published:** 2026-12-08 | **Lang:** JA | **License:** CC BY-NC 4.0
   - *Keywords:* large language models, information deficit, judgment abstention, partial artifact retention, escalating completion pressure, two-tier defense mechanism, missing-value bias, replication study
 2. **Soft Withdrawal in LLMs under Non-Abusive Meta-Critique: A Small-Scale Matched-Pair Observation and Compliance with Explicit Behavioral Constraints**
